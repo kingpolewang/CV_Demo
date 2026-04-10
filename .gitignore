@@ -1,0 +1,6 @@
+.idea
+results/
+*.pth
+*.pt
+*.ckpt
+*.onnx
